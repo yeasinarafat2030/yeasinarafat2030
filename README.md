@@ -1,16 +1,32 @@
-## Hi there 👋
+# MIAH YEASIN
 
-<!--
-**yeasinarafat2030/yeasinarafat2030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+こんにちは。MIAH YEASINです。日本でITエンジニアとして働くことを目指しています。
 
-Here are some ideas to get you started:
+## 学歴
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 専門学校駿台ITビジネスカレッジ ITエキスパート科 システムエンジニアコース在学中
+- 2027年3月卒業見込み
+
+## スキル
+
+- Java
+- HTML / CSS
+- Linux
+- ネットワーク基礎
+- Microsoft Access
+- MS Office
+
+## 日本語
+
+- 日本語能力試験（JLPT）N3（2024年7月取得）
+- 母語：ベンガル語
+
+## 現在学習中
+
+- Javaプログラミング
+- Web開発
+
+## 目標
+
+- 日本でITエンジニアとして働くこと
+- 2027年4月入社の新卒IT職を探しています。
