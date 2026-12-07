@@ -11,10 +11,11 @@
 
 - Java
 - HTML / CSS
+- JavaScript
 - Linux
 - ネットワーク基礎
 - Microsoft Access
-- MS Office
+- MS Office（Excel / Word / PowerPoint / Access）
 
 ## 日本語
 
